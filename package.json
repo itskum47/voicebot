@@ -1,0 +1,15 @@
+{
+  "name": "voicebot",
+  "version": "1.0.0",
+  "description": "Simple voice assistant with Google WaveNet TTS",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@google-cloud/text-to-speech": "^5.0.0",
+    "@google/generative-ai": "^0.21.0",
+    "cors": "^2.8.5",
+    "express": "^4.18.2"
+  }
+}
